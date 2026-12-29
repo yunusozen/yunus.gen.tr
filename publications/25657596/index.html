@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="Port scanning is reconnaissance in which an attacker probes ports to identify services on a target. Detection counts distinct ports contacted by a source w" />
+    <meta name="citation_title" content="Evaluating Port Scan Detection and Blocking Under Different Attack Rates and Processing Capacities" />
+    <meta name="citation_author" content="Özdamar, Buket" />
+    <meta name="citation_author" content="Özen, Yunus" />
+    <meta name="citation_publication_date" content="2026/12/21" />
+    <meta name="citation_conference_title" content="ForisConf December 2026" />
+    <meta name="citation_inbook_title" content="ForisConf December 2026 Proceedings Book" />
+    <meta name="citation_publisher" content="ForisConf Organizing Committee" />
+    <meta name="citation_firstpage" content="189" />
+    <meta name="citation_lastpage" content="194" />
+    <meta name="citation_doi" content="10.5281/zenodo.25657596" />
+    <meta name="citation_pdf_url" content="https://yunus.gen.tr/publications/25657596/forisconf-2026-12-paper-60.pdf" />
+    <title>Evaluating Port Scan Detection and Blocking Under Different Attack Rates and Processing Capacities — Yunus Özen</title>
+    <link rel="canonical" href="https://yunus.gen.tr/publications/25657596/" />
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="header-topline"><a class="site-title" href="/">Yunus Özen</a><p class="site-tagline">Free software advocate</p></div>
+      <nav aria-label="Main navigation"><a href="/">Home</a><a href="/#publications">Publications</a></nav>
+    </header>
+    <main>
+      <article>
+        <h1>Evaluating Port Scan Detection and Blocking Under Different Attack Rates and Processing Capacities</h1>
+        <p>Buket Özdamar, Yunus Özen</p>
+        <p><em>ForisConf December 2026 Proceedings Book</em>, 189–194 (2026).</p>
+        <p><a href="forisconf-2026-12-paper-60.pdf">Download full text (PDF)</a> · <a href="https://doi.org/10.5281/zenodo.25657596">Zenodo record and DOI</a></p>
+        <h2>Abstract</h2>
+        <p>Port scanning is reconnaissance in which an attacker probes ports to identify services on a target. Detection counts distinct ports contacted by a source within a time window and compares the count with a threshold. This study evaluates detection performance and cost. Using a network simulator, we compare two fixed-threshold methods, an adaptive method, and a hybrid of the short-window fixed and adaptive methods across six scan rates, up to 5,000 probes per second. We model the server as a queue with parallel processors and evaluate two- and four-processor configurations. We test attackers that stop after blocking or resume scanning when the block expires. We also examine blocking when an innocent user shares the attacker&#x27;s address. All 164 configurations are repeated ten times. The short-window fixed threshold misses slow scans; the long-window threshold detects all scans but also blocks the monitoring tool. The adaptive method raises no false alarms but detects attacks four seconds late. The hybrid detects every scan from 10 probes per second upward without false alarms and protects legitimate users as effectively as the fast fixed method. Processor count affects user waiting time when delayed detection lets traffic exceed capacity. Against a persistent attacker, adaptive detection causes setup delays of up to three seconds. Short blocks do not protect the innocent user, because the attacker is blocked again whenever scanning resumes.</p>
+        <p>Published by ForisConf Organizing Committee. <a href="https://creativecommons.org/licenses/by/4.0/">Creative Commons Attribution 4.0 International</a>.</p>
+      </article>
+    </main>
+  </body>
+</html>

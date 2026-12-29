@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="Quantum convolutional neural networks (QCNNs) are well suited to near-term quantum devices owing to their shallow circuits and few trainable parameters. Th" />
+    <meta name="citation_title" content="Effect of Weight Sharing and Rotation Angle Constraints on the Performance and Parameter Efficiency of Quantum Convolutional Neural Networks" />
+    <meta name="citation_author" content="Tunç, Aysu" />
+    <meta name="citation_author" content="Özen, Yunus" />
+    <meta name="citation_author" content="Özen, Göksu Zekiye" />
+    <meta name="citation_publication_date" content="2026/12/21" />
+    <meta name="citation_conference_title" content="ForisConf December 2026" />
+    <meta name="citation_inbook_title" content="ForisConf December 2026 Proceedings Book" />
+    <meta name="citation_publisher" content="ForisConf Organizing Committee" />
+    <meta name="citation_firstpage" content="60" />
+    <meta name="citation_lastpage" content="65" />
+    <meta name="citation_doi" content="10.5281/zenodo.25656944" />
+    <meta name="citation_pdf_url" content="https://yunus.gen.tr/publications/25656944/forisconf-2026-12-paper-21.pdf" />
+    <title>Effect of Weight Sharing and Rotation Angle Constraints on the Performance and Parameter Efficiency of Quantum Convolutional Neural Networks — Yunus Özen</title>
+    <link rel="canonical" href="https://yunus.gen.tr/publications/25656944/" />
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="header-topline"><a class="site-title" href="/">Yunus Özen</a><p class="site-tagline">Free software advocate</p></div>
+      <nav aria-label="Main navigation"><a href="/">Home</a><a href="/#publications">Publications</a></nav>
+    </header>
+    <main>
+      <article>
+        <h1>Effect of Weight Sharing and Rotation Angle Constraints on the Performance and Parameter Efficiency of Quantum Convolutional Neural Networks</h1>
+        <p>Aysu Tunç, Yunus Özen, Göksu Zekiye Özen</p>
+        <p><em>ForisConf December 2026 Proceedings Book</em>, 60–65 (2026).</p>
+        <p><a href="forisconf-2026-12-paper-21.pdf">Download full text (PDF)</a> · <a href="https://doi.org/10.5281/zenodo.25656944">Zenodo record and DOI</a></p>
+        <h2>Abstract</h2>
+        <p>Quantum convolutional neural networks (QCNNs) are well suited to near-term quantum devices owing to their shallow circuits and few trainable parameters. This study examines two design choices, weight sharing across the blocks of a layer, which determines the number of trainable parameters, and restriction of the range of the rotation angles. An eight-qubit QCNN with two alternative convolution blocks is trained on two binary MNIST tasks of different difficulty, 0 versus 1 and 3 versus 8, under three angle bounds and from ten initializations per configuration, yielding 240 noise-free simulated runs. Performance is evaluated with the Matthews correlation coefficient (MCC), accuracy and F1 score, using exact rank-based tests with Holm correction and bootstrap intervals. Weight sharing reduced the number of parameters by 74%, from 92 to 24. Under the two wider bounds, this decreased the MCC by 0.02–0.07 on the easier task and by approximately 0.10 on the harder task in both architectures. Restricting the angles to half of their full range produced no detectable change. Restricting them to a quarter of the range reduced the performance of the shared model in one architecture and of the unshared model in the other. This opposite response represents the combined effect of the narrower range and of the smaller initial angles and effective step size that accompany it under the tanh parameterization.</p>
+        <p>Published by ForisConf Organizing Committee. <a href="https://creativecommons.org/licenses/by/4.0/">Creative Commons Attribution 4.0 International</a>.</p>
+      </article>
+    </main>
+  </body>
+</html>

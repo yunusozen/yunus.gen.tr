@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="Edge middleboxes face an immediate operational wall when line-rate packet forwarding collides with stateful connection tracking. We study this penalty in t" />
+    <meta name="citation_title" content="Performance and Security Trade-offs of Stateful Firewall NAT Mechanisms Under High-Concurrency Workloads" />
+    <meta name="citation_author" content="Kayrancıoğlu, Türkalp Burak" />
+    <meta name="citation_author" content="Özen, Yunus" />
+    <meta name="citation_publication_date" content="2026/12/21" />
+    <meta name="citation_conference_title" content="ForisConf December 2026" />
+    <meta name="citation_inbook_title" content="ForisConf December 2026 Proceedings Book" />
+    <meta name="citation_publisher" content="ForisConf Organizing Committee" />
+    <meta name="citation_firstpage" content="237" />
+    <meta name="citation_lastpage" content="242" />
+    <meta name="citation_doi" content="10.5281/zenodo.25657838" />
+    <meta name="citation_pdf_url" content="https://yunus.gen.tr/publications/25657838/forisconf-2026-12-paper-73.pdf" />
+    <title>Performance and Security Trade-offs of Stateful Firewall NAT Mechanisms Under High-Concurrency Workloads — Yunus Özen</title>
+    <link rel="canonical" href="https://yunus.gen.tr/publications/25657838/" />
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="header-topline"><a class="site-title" href="/">Yunus Özen</a><p class="site-tagline">Free software advocate</p></div>
+      <nav aria-label="Main navigation"><a href="/">Home</a><a href="/#publications">Publications</a></nav>
+    </header>
+    <main>
+      <article>
+        <h1>Performance and Security Trade-offs of Stateful Firewall NAT Mechanisms Under High-Concurrency Workloads</h1>
+        <p>Türkalp Burak Kayrancıoğlu, Yunus Özen</p>
+        <p><em>ForisConf December 2026 Proceedings Book</em>, 237–242 (2026).</p>
+        <p><a href="forisconf-2026-12-paper-73.pdf">Download full text (PDF)</a> · <a href="https://doi.org/10.5281/zenodo.25657838">Zenodo record and DOI</a></p>
+        <h2>Abstract</h2>
+        <p>Edge middleboxes face an immediate operational wall when line-rate packet forwarding collides with stateful connection tracking. We study this penalty in the Linux kernel across Netfilter iptables, native nftables, dynamic masquerading, and port-constrained Carrier-Grade NAT (CGNAT) pools up to 10,000 concurrent flows. The reported values are produced by a seeded parametric cost model of these mechanisms rather than by traffic measurements; validating them on a live testbed is left to future work. The throughput gap is immediate: tracking connection states sheds 24.5% of raw L3 routing throughput at 1,000 flows (dropping from 3587.4 Mbps to 2708.8 Mbps in iptables-SNAT). At 10,000 concurrent sessions, SoftIRQ processing monopolizes 49.0% of gateway CPU cycles in iptablesSNAT, up from 27.2% under bare routing, while MASQUERADE imposes an additional system-level overhead (44.7% Sys CPU vs. 40.1%) that we attribute to routing lookups. Beyond compute starvation, source port exhaustion in a 512-port CGNAT pool is hypothesized to force conntrack hash table scans; while deterministically dropping 94.9% of offered flows at 10,000 flows, this hunting loop explodes mean latency from 0.087 ms to 12.699 ms and inflates p99 tail latency to 55.654 ms, illustrating how state-exhaustion queueing may penalize forwarding paths.</p>
+        <p>Published by ForisConf Organizing Committee. <a href="https://creativecommons.org/licenses/by/4.0/">Creative Commons Attribution 4.0 International</a>.</p>
+      </article>
+    </main>
+  </body>
+</html>
